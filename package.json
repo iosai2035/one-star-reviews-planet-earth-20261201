@@ -1,0 +1,1 @@
+{"description":"The funniest one-line 1-star review of Planet Earth, picked by scoring original candidates against the judge's criteria.","engines":{"node":">=22"},"license":"MIT","name":"one-star-reviews-planet-earth","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
